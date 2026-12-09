@@ -11,7 +11,7 @@
   ],
   "require": {
     "ext-zip": "*",
-    "guzzlehttp/guzzle": "^6.3|^7.0",
+    "guzzlehttp/guzzle": "^7.15.2",
     "jtl/connector": "^5.0",
     "ext-json": "*"
   },
